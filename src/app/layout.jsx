@@ -16,7 +16,10 @@ const geistMono = localFont({
 export const metadata = {
     metadataBase: new URL("https://use-imperative-handle.levkovich.dev"),
     alternates: {canonical: "./"},
-    title: "useImperativeHandle examples",
+    title: {
+        default: "useImperativeHandle examples",
+        template: "%s | useImperativeHandle examples",
+    },
     description: "These examples for useImperativeHandle topic on hackernoon web site",
 };
 
